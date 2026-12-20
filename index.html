@@ -1,0 +1,208 @@
+<html>
+<head>
+    <meta property="og:title" content="Whispers From The Void">
+    <meta property="og:description" content="The forbidden archive was never meant for unprepared minds. Within its depths lie the horrors faced by the Sons of Monas when the cosmic boundary wore dangerously thin.">
+	<meta property="og:image" content="https://fraser.epizy.com/php/Images/letters.jpg">
+    <meta property="og:url" content="https://fraser.epizy.com/php/Index.php">
+    <meta property="og:type" content="website">
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans&display=swap" rel="stylesheet">
+    <title>Pick-a-Game</title>
+    <script src="games.js"></script>
+    <style>
+        html {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 80%;
+            color: #fff;
+        }
+
+        body {
+            padding: 2rem 0.66rem 4rem 0.66rem;
+            text-align: center;
+        }
+
+        #background
+        {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: -1;
+            transform: scale(1.1);
+        }
+        #background::after
+        {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(#000, #004);
+            background-attachment: fixed;
+        }
+
+        ul, li { 
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem 0.66rem;
+        }
+        li {
+            padding: 1rem;
+            flex: 27rem 0 0;
+
+            border-radius: 12px;
+            background: radial-gradient(#fff, #f0f0f0);
+            color: #666;
+
+            overflow: hidden;
+            position: relative;
+
+            padding-top: 2rem;
+        }
+
+        img.banner {
+            position: absolute;
+            height: 9rem;
+            width: 100%;
+            top: 0;
+            left: 0;
+            right: 0;
+            object-fit: cover;
+            opacity: 0.5;
+            filter: blur(2px);
+        }
+
+        li > div {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            text-align: left;
+        }
+
+        li > div > div + div {
+            margin-top: 0.66rem;
+        }
+
+        img.icon {
+            width: 4rem;
+            aspect-ratio: 1;
+            object-fit: cover;
+            z-index: 999;
+
+            width: 9rem;
+            align-self: center;
+            border: 8px solid #fff;
+            border-radius: 50%;
+        }
+
+        li div.title {
+            align-self: center;
+            text-align: center;
+            z-index: 999;
+        }
+        li div.title span:first-child {
+            font-size: 200%;
+            font-weight: bold;
+            font-family: 'Montserrat';
+            color: #000;
+        }
+        li div.title span.year {
+            padding-left: 0.125em;
+            font-size: 133%;
+            color: #000;
+        }
+
+        li div.type {
+            align-self: center;
+            margin: 0;
+            color: #666;
+        }
+        li div.description {
+            flex-grow: 1;
+            text-align: justify;
+        }
+
+        li div.stats {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: space-between;
+        }
+        li div.stats > div {
+            flex: 33% 1 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 0.33rem;
+            min-height: 5rem;
+        }
+        li div.stats > div + div {
+            border-left: 1px solid #999;
+        }
+
+        li div.stats > div > span:first-child {
+            color: #333;
+            font-weight: bold;
+        }
+        li div.stats > div > span:last-child {
+            font-family: 'Alumni Sans';
+            font-size: 233%;
+            line-height: 0.75;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="background"></div>
+    <div id="content">
+    </div>
+    <script>
+        let html = "<ul>";
+        _games.forEach(game => {
+
+
+            html += "<li><div>";
+            html += `<img class="banner" `;
+            if( game.bannerPosition ) {
+                html += `style="object-position: ${game.bannerPosition}" `;
+            }
+            html += `src="${game.image}" />`;
+            html += `<img class="icon" src="${game.image}" />`;
+            html += `<div class="title">`;
+              html += `<span>${game.id}</span>`;
+              html += `<span class="year">(${game.year})</span>`;
+            html += `</div>`;
+            html += `<div class="type">${game.type}</div>`;
+            html += `<div class="description">`;
+            game.description.forEach(desc => {html += `<p>${desc}</p>`;});
+            html += `</div>`;
+            html += `<div class="stats">`;
+              html += `<div class="complexity"><span>Complexity</span><span>${game.complexity}</span></div>`;
+              html += `<div class="learning-time"><span>Learning Time</span><span>${game.learningTime}</span></div>`;
+              html += `<div class="duration"><span>Duration</span><span>${game.duration}</span></div>`;
+            html += `</div>`;
+            html += "</div></li>";
+        });
+
+        html += "</ul>";
+        document.getElementById("content").innerHTML = html;
+    </script>
+</body>
+</html>
