@@ -4,9 +4,8 @@ const _unorderedGames = [
         "year": "1995",
         "type": "Board Game",
         "description": [
-            "In CATAN (formerly The Settlers of Catan), players try to be the dominant force on the island of Catan by building settlements, cities and roads.",
-            "On each turn dice are rolled to determine which resources the island produces, and players build structures by 'spending' those resources. Players must trade with each other to acquire resources they are missing.",
-            "Each land type, with the exception of the unproductive desert, produces a specific resource: hills produce brick, forests produce wood, mountains produce ore, fields produce wheat, and pastures produce sheep.",
+            "CATAN is <i>the</i> classic strategy and trading game where players collect resources, trade with each other, and build roads, settlements and cities to be the first to reach 10 victory points.",
+            "Roll the dice to produce resources, then use them to expand your empire. Trade wisely to get what you need and outsmart your opponents!",
         ],
         "complexity": "Medium",
         "learningTime": "Medium-Quick",
@@ -18,9 +17,8 @@ const _unorderedGames = [
         "year": "2008",
         "type": "Board Game",
         "description": [
-            "Each turn in DIXIT, one player is the storyteller who chooses a card from their hand, then expresses that card with sounds or words. Each other player then selects the card from their hand that best matches that expression.",
-            "The cards are gathered together and each player guesses which card belongs to the storyteller. If nobody or everybody guesses the correct card, the storyteller scores no points and everyone else scores 2. Otherwise, the storyteller and whoever found the correct answer score 3 points.",
-            "The game ends when the deck is empty or if a player has scored at least 30 points. In either case, the player with the most points wins."
+            "DIXIT is a creative guessing game where one player, the storyteller, describes one of their cards using words, sounds or clues. Everyone else chooses a card from their hand that best matches the description. The cards are shuffled and revealed, and players must guess which one belongs to the storyteller.",
+            "Score points by being creative with your clues and clever with your guesses!",
         ],
         "complexity": "Light",
         "learningTime": "Very Quick",
@@ -32,8 +30,8 @@ const _unorderedGames = [
         "year": "2025",
         "type": "Board Game",
         "description": [
-            "MAGICAL ATHLETE is a racing game of pure chaos! Roll a die and move your racer that many spaces - but all the racers have wacky, game-breaking abilities. Race four times, then whoever has the most points wins!",
-            "Before the racing begins, players draft four racers into their team. Then, for each race, players choose a racer from their team. A race ends once two racers have crossed the finish line."
+            "MAGICAL ATHLETE is a racing game of pure chaos, full of bizarre characters and game-changing abilities!",
+            "Draft a team of four racers, then choose one to compete in each of four races. Roll the dice, move towards the finish line and use your racer's unique abilities to gain an advantage. The first two racers to finish end each race, and the player with the most points after four races wins!",
         ],
         "complexity": "Medium-Light",
         "learningTime": "Very Quick",
@@ -45,14 +43,14 @@ const _unorderedGames = [
         "year": "2018",
         "type": "Board Game",
         "description": [
-            "The nefarious Marquise de Cat has seized control of the forest, intent on harvesting its riches. The Woodland Alliance have banded together and seek to break free from the rule of the Cats. The proud, squabbling Eyrie have found a new commander who they hope will lead them to overthrow the usurping cats and resume their ancient birthright. Meanwhile, wandering Vagabonds look to take advantage of all the unrest for their own gain.",
-            "ROOT is a game of adventure and war in which players battle for control of the forest. Each faction in Root has unique capabilities and different victory conditions.",
+            "The ruthless Marquise de Cat has taken control of the forest, eager to exploit its riches. The Woodland Alliance are rising up to overthrow the Cats, while the ambitious Eyrie have united under a new leader eager to reclaim their ancient birthright. Meanwhile, the wandering Vagabonds seek to profit from the chaos and conflict.",
+            "ROOT is a game of adventure and war in which players battle for control of the forest. Each faction has unique abilities, strategies and victory conditions. Choose your side, outsmart your opponents and fight to rule the woodland!",
         ],
         "complexity": "Medium-Heavy",
         "learningTime": "Medium-Long",
         "duration": "90 to 120 minutes",
         "image": "images/root.webp",
-        "bannerPosition": "0 -170px",
+        "bannerPosition": "0 -140px",
     },
     /*
     {
@@ -75,9 +73,8 @@ const _unorderedGames = [
         "year": "2013",
         "type": "Card Game",
         "description": [
-            "SKULL KING is a trick-taking game where players bid for how many tricks they think they'll win. In this game the bidding takes place simultaneously. As players must win the exact number of tricks that they bid, winning too many tricks is just as bad as winning too few.",
-            "Skull King uses a deck that consists of four suits numbered 1-13, five Escape cards, two Mermaids, five Pirate cards, 1 Tigress card, and 1 Skull King card. The game lasts ten rounds, and each round players are dealt as many cards as the number of the round.", 
-            "Standard rules apply for playing cards: one player leading and other players following suit, if possible. However, a player may always choose to play a special card - and the power of those cards might let you win a trick that otherwise would have gotten away.",
+            "SKULL KING is a trick-taking game where players simultaneously bid on how many tricks they think they'll win each round. Play your cards carefully, using special cards like Pirates, Mermaids and the Skull King to outsmart your opponents.",
+            "Get your prediction exactly right to score points - winning too many tricks is just as bad as winning too few!",
         ],
         "complexity": "Medium-Light",
         "learningTime": "Quick",
@@ -89,10 +86,8 @@ const _unorderedGames = [
         "year": "2019",
         "type": "Board Game",
         "description": [
-            "WINGSPAN is a competitive, card-driven, engine-building board game.",
-            "You are bird enthusiasts - researchers, bird watchers, and ornithologists - seeking to attract the best birds to one of three habitats in your wildlife preserve. The habitats focus on several key aspects of growth:",
-            "* Place birds cards at the cost of food tokens and eggs<br/>* Gain food tokens <br/>* Lay eggs<br/>* Draw from hundreds of unique bird cards",
-            "The winner is the player with the most points after 4 rounds.",
+            "WINGSPAN is a competitive engine-building game where you attract birds to your wildlife reserve. Collect food, lay eggs and play bird cards across three habitats, each with unique abilities.",
+            "Build the best reserve and score the most points over four rounds to win!",
         ],
         "complexity": "Medium",
         "learningTime": "Medium",
@@ -105,8 +100,7 @@ const _unorderedGames = [
         "year": "2000",
         "type": "Board Game",
         "description": [
-            "CARCASSONNE is a tile placement game in which players place a tile into the ever growing Southern French landscape. The tile might feature a city, a road, a cloister, or grassland, and it must be placed adjacent to matching tiles that have already been played. Having placed a tile, the player can then decide to place one of their meeple in one of the areas on it. When that area is complete that meeple scores points for its owner.",
-            "During a game of Carcassonne, players are faced with decisions like: \"Is it really worth putting my last meeple there?\" or \"Should I use this tile to expand my city, or stop an opponent?\"",
+            "CARCASSONNE is a tile-placement game where players build a landscape of cities, roads, cloisters and fields. Place tiles strategically, deploy your meeples and score points by completing features across the map."
         ],
         "complexity": "Medium-Light",
         "learningTime": "Medium-Quick",
@@ -118,8 +112,7 @@ const _unorderedGames = [
         "year": "2016",
         "type": "Board Game",
         "description": [
-            "What are these strange symbols on the map? They are code for locations where spies must contact secret agents!",
-            "Two rival spymasters know the agent in each location. They deliver coded messages telling their field operatives where to go for clandestine meetings. Operatives must be clever. A decoding mistake could lead to an unpleasant encounter with an enemy agent – or worse, with the assassin! Both teams race to contact all their agents, but only one team can win.",
+            "Two rival spymasters know the secret identities hidden behind the symbols on the map. Using clever one-word clues, they guide their teammates to find their agents. Guess carefully, though - a wrong choice could reveal an enemy agent or lead straight to the assassin!",
         ],
         "complexity": "Light",
         "learningTime": "Quick",
