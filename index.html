@@ -183,7 +183,7 @@
             if( game.bannerPosition ) {
                 html += `style="object-position: ${game.bannerPosition}" `;
             }
-            html += `src="${game.image}" />`;
+            html += `src="${game.banner ? game.banner : game.image}" />`;
             html += `<img class="icon" src="${game.image}" />`;
             html += `<div class="title">`;
               html += `<span>${game.id}</span>`;

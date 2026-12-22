@@ -11,6 +11,8 @@ const _unorderedGames = [
         "learningTime": "Medium-Quick",
         "duration": "90 to 120 minutes",
         "image": "images/catan.webp",
+        "banner": "images/catan-board.jpg",
+        "bannerPosition": "0 -110px",
     },
     {
         "id": "Dixit",
@@ -24,6 +26,7 @@ const _unorderedGames = [
         "learningTime": "Very Quick",
         "duration": "45 to 60 minutes",
         "image": "images/dixit.webp",
+        "banner": "images/dixit-board.jpg",
     },
     {
         "id": "Magical Athlete",
@@ -37,6 +40,7 @@ const _unorderedGames = [
         "learningTime": "Very Quick",
         "duration": "30 to 45 minutes",
         "image": "images/magical.webp",
+        "banner": "images/magical-table.jpg",
     },
     {
         "id": "Root",
@@ -50,7 +54,7 @@ const _unorderedGames = [
         "learningTime": "Long",
         "duration": "120 to 150 minutes",
         "image": "images/root.webp",
-        "bannerPosition": "0 -140px",
+        "banner": "images/root-board.webp",
     },
     /*
     {
@@ -80,6 +84,7 @@ const _unorderedGames = [
         "learningTime": "Quick",
         "duration": "45 to 60 minutes",
         "image": "images/skull-king.webp",
+        "banner": "images/skull-king-cards.jpg",
     },
     {
         "id": "Wingspan",
@@ -93,7 +98,7 @@ const _unorderedGames = [
         "learningTime": "Medium",
         "duration": "90 to 120 minutes",
         "image": "images/wingspan.webp",
-        "bannerPosition": "0 -85px",
+        "banner": "images/wingspan-table.webp",
     },
     {
         "id": "Carcassonne",
@@ -106,6 +111,7 @@ const _unorderedGames = [
         "learningTime": "Medium-Quick",
         "duration": "60 to 90 minutes",
         "image": "images/carcassonne.webp",
+        "banner": "images/carcassonne-board.jpg",
     },
     {
         "id": "Codenames: Pictures",
@@ -118,6 +124,7 @@ const _unorderedGames = [
         "learningTime": "Quick",
         "duration": "15 to 30 minutes",
         "image": "images/codenames.webp",
+        "banner": "images/codenames-board.webp",
     },
 ];
 
