@@ -1,7 +1,7 @@
 <html>
 <head>
     <meta property="og:title" content="Pick-A-Game">
-    <meta property="og:description" content="Browse the collection of 6-player games I own, explore the details of each one, and help choose which games we should play together on 4th January!">
+    <meta property="og:description" content="Browse my collection of 6-player games, to help choose which games we should play together on 4th January!">
 	<meta property="og:image" content="https://fraser-rennie73.github.io/pick-a-game/images/games.webp">
     <meta property="og:url" content="https://fraser-rennie73.github.io/pick-a-game/">
     <meta property="og:type" content="website">
@@ -46,6 +46,7 @@
             height: 100%;
             background: radial-gradient(#000, #004);
             background-attachment: fixed;
+            background: radial-gradient(#A8D5CC, #2A7774);
         }
 
         ul, li { 
@@ -72,6 +73,7 @@
             position: relative;
 
             padding-top: 2rem;
+            border: 1px solid rgba(0,0,0, 0.5);
         }
 
         img.banner {
@@ -100,14 +102,14 @@
         }
 
         img.icon {
-            width: 4rem;
+            width: 7rem;
             aspect-ratio: 1;
+            border-radius: 50%;
             object-fit: cover;
+            object-position: top center;
             z-index: 999;
 
-            width: 7rem;
             align-self: center;
-            border-radius: 50%;
             border: 8px solid #fafafa;
         }
 
@@ -121,11 +123,13 @@
             font-weight: bold;
             font-family: 'Montserrat';
             color: #000;
+            color: #263638;
         }
         li div.title span.year {
             padding-left: 0.125em;
             font-size: 125%;
             color: #000;
+            color: #263638;
         }
 
         li div.type {
@@ -160,6 +164,7 @@
         li div.stats > div > span:first-child {
             color: #333;
             font-weight: bold;
+            color: #263638;
         }
         li div.stats > div > span:last-child {
             font-family: 'Alumni Sans';
